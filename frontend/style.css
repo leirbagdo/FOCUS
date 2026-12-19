@@ -147,3 +147,26 @@ body.focus-page{display:block}
 .focus-page aside:not(.open){visibility:hidden}
 .focus-page aside.open{visibility:visible}
 @media(max-width:680px){aside:not(.open){visibility:hidden}aside.open{visibility:visible}}
+/* Exam archive: compact, searchable, no PDF downloads on initial load. */
+.catalog-view-tabs,.catalog-tabs,.catalog-actions,.catalog-pagination{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.catalog-view-tabs{margin-bottom:16px}
+.catalog-tabs{padding-bottom:15px;border-bottom:1px solid var(--border);margin-bottom:17px}
+.catalog-chip{background:transparent;color:var(--muted);border:1px solid var(--border);padding:8px 13px;border-radius:9px;font-weight:600}
+.catalog-chip.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.catalog-chip span{font-size:11px;opacity:.8;margin-left:4px}
+.catalog-filters{display:grid;grid-template-columns:minmax(0,1fr) 145px;gap:12px}
+.catalog-result-count{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:19px 0 5px}
+.catalog-item{padding:16px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:15px}
+.catalog-item h3{font-size:15px;margin:5px 0;line-height:1.35}
+.catalog-meta{font-size:11px;color:var(--muted);font-weight:600}
+.catalog-item p{font-size:12px;line-height:1.5}
+.catalog-actions{justify-content:flex-end}
+.catalog-actions a,.catalog-actions button{font-size:12px;white-space:nowrap}
+.catalog-link{text-decoration:none;display:inline-flex;align-items:center}
+.catalog-pagination{justify-content:center;margin-top:17px}
+.catalog-note{margin-top:20px;color:var(--muted);font-size:12px}
+.catalog-note summary{cursor:pointer}
+.catalog-note p{padding:12px 0;line-height:1.6}
+.catalog-note a{margin-right:12px}
+@media(max-width:850px){.catalog-item{grid-template-columns:1fr;gap:9px}.catalog-actions{justify-content:flex-start}}
+@media(max-width:480px){.catalog-filters{grid-template-columns:1fr 100px}.catalog-tabs{gap:5px}.catalog-chip{padding:7px 9px}.catalog-view-tabs button{font-size:12px}}
