@@ -170,3 +170,26 @@ body.focus-page{display:block}
 .catalog-note a{margin-right:12px}
 @media(max-width:850px){.catalog-item{grid-template-columns:1fr;gap:9px}.catalog-actions{justify-content:flex-start}}
 @media(max-width:480px){.catalog-filters{grid-template-columns:1fr 100px}.catalog-tabs{gap:5px}.catalog-chip{padding:7px 9px}.catalog-view-tabs button{font-size:12px}}
+/* Agenda, source-backed mocks and PDF indexing */
+.wide-dialog{width:min(900px,95vw);max-width:95vw}
+.importer .question-view{max-height:48vh;min-height:150px}
+.importer .compact-detail{padding:8px 0}
+.importer select,.importer textarea{width:100%}
+.calendar-summary,.cal-legend{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0;color:var(--muted);font-size:12px}
+.cal-day{text-align:left;color:var(--text);min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px;overflow:hidden}
+.cal-day.planned{border-top:2px solid var(--accent)}
+.cal-day.chosen{outline:2px solid var(--accent);outline-offset:-2px;background:var(--panel2)}
+.cal-day small{white-space:normal;text-align:left;overflow-wrap:anywhere;line-height:1.3;margin-top:0}
+.day-topic{color:var(--accent);font-size:11px!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cal-event{color:var(--green)}
+.calendar-dot{width:9px;height:9px;background:var(--accent);display:inline-block;border-radius:50%;margin-right:5px}
+.calendar-dot.done{background:var(--green)}
+.calendar-detail-head,.mock-run-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.calendar-detail-head h2{margin:5px 0}
+.calendar-events:empty{display:none}
+.mock-answer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(35px,1fr));gap:5px;max-height:240px;overflow:auto}
+.mock-answer-grid button{padding:7px 2px}
+.mock-answer-grid .marked{border-color:var(--green);color:var(--green)}
+.mock-answer-grid .chosen{outline:2px solid var(--accent);outline-offset:-2px}
+.mock-clock{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.calendar-panel{padding:12px}.calendar{gap:3px}.cal-day{min-height:55px;padding:4px}.day-topic{font-size:9px!important;-webkit-line-clamp:2}.cal-event{font-size:9px!important}.cal-legend{justify-content:flex-start}}
