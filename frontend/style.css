@@ -143,3 +143,7 @@ body.focus-page{display:block}
  .focus-toolbar .text-button{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+.discard-button{color:var(--red)}
+.focus-page aside:not(.open){visibility:hidden}
+.focus-page aside.open{visibility:visible}
+@media(max-width:680px){aside:not(.open){visibility:hidden}aside.open{visibility:visible}}
